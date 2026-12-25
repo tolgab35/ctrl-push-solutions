@@ -14,6 +14,7 @@ A step is one small piece of work my code does, so fewer steps means faster code
 | World 1 · Arrays | [Pair Sum](world-1-arrays/pair-sum) | Easy | 12 steps | HashMap | 2026-12-24 |
 | World 1 · Arrays | [Pair Sum](world-1-arrays/pair-sum) | Elite | 5,678 steps | HashMap + Empty Check + Duplicates | 2026-12-24 |
 | World 1 · Arrays | [Longest Streak](world-1-arrays/longest-streak) | Easy | 67 steps | Double Loop + Duplicates | 2026-12-25 |
+| World 1 · Arrays | [Sorted Pair Sum](world-1-arrays/sorted-pair-sum) | Easy | 9 steps | Double Loop | 2026-12-25 |
 
 <!-- ctrl-push:progress:end -->
 
