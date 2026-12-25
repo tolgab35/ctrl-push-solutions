@@ -4,12 +4,12 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { solve } from './solution.ts';
 
-test('[3, 18, 2, 2]', () => {
-  assertSolves([3, 18, 2, 2]);
+test('[13, 20, 7, 19, 27]', () => {
+  assertSolves([13, 20, 7, 19, 27]);
 });
 
-test('[23, 6, 12, 1]', () => {
-  assertSolves([23, 6, 12, 1]);
+test('[20, 21, 8, 8, 10]', () => {
+  assertSolves([20, 21, 8, 8, 10]);
 });
 
 test('empty list', () => {
