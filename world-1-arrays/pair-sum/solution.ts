@@ -1,7 +1,19 @@
-// CTRL+PUSH · Pair Sum · Double Loop
+// CTRL+PUSH · Pair Sum · Double Loop + Empty Check
 
 export function solve(nums: number[], target: number): [number, number] | null {
-  return doubleLoop(nums, target);
+  return emptyCheck(nums, target, doubleLoop);
+}
+
+function emptyCheck(
+  nums: number[],
+  target: number,
+  next: (nums: number[], target: number) => [number, number] | null,
+): [number, number] | null {
+  // An empty list has no pair to find.
+  if (nums.length === 0) {
+    return null;
+  }
+  return next(nums, target);
 }
 
 function doubleLoop(nums: number[], target: number): [number, number] | null {
