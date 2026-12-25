@@ -1,1 +1,23 @@
 # ctrl-push-solutions
+
+My solutions from **CTRL+PUSH**, a deckbuilder where the cards are real TypeScript functions.
+
+## Progress
+
+A step is one small piece of work my code does, so fewer steps means faster code. The table keeps my best result. The folder holds the last code that passed.
+
+<!-- ctrl-push:progress:start -->
+
+| World | Problem | Level | Best | Cards | Solved |
+| --- | --- | --- | --- | --- | --- |
+| World 1 · Arrays | [Seen Twice](world-1-arrays/seen-twice) | Easy | 11 steps | Double Loop | 2026-12-24 |
+
+<!-- ctrl-push:progress:end -->
+
+## Run the tests
+
+Every solution comes with its own tests. With Node.js 24 or newer, run this in the main folder:
+
+```
+node --test
+```
