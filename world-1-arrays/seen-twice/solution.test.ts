@@ -4,12 +4,16 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 import { solve } from './solution.ts';
 
-test('[19, 11, 25, 22, 22]', () => {
-  assertSolves([19, 11, 25, 22, 22]);
+test('[3, 18, 2, 2]', () => {
+  assertSolves([3, 18, 2, 2]);
 });
 
-test('[2, 21, 14, 3, 9]', () => {
-  assertSolves([2, 21, 14, 3, 9]);
+test('[23, 6, 12, 1]', () => {
+  assertSolves([23, 6, 12, 1]);
+});
+
+test('empty list', () => {
+  assertSolves([]);
 });
 
 /** More than one answer can be right, so this checks the answer instead of comparing it. */

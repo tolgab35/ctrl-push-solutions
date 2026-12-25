@@ -1,18 +1,15 @@
-// CTRL+PUSH · Seen Twice · HashMap + Negatives
+// CTRL+PUSH · Seen Twice · HashMap + Empty Check
 
 export function solve(nums: number[]): boolean {
-  return negatives(nums, hashMap);
+  return emptyCheck(nums, hashMap);
 }
 
-function negatives(nums: number[], next: (nums: number[]) => boolean): boolean {
-  // Find the lowest number, if any is below zero.
-  let lowest = 0;
-  for (let i = 0; i < nums.length; i++) {
-    lowest = Math.min(lowest, nums[i]!);
+function emptyCheck(nums: number[], next: (nums: number[]) => boolean): boolean {
+  // An empty list has nothing to repeat.
+  if (nums.length === 0) {
+    return false;
   }
-  // Move the whole list up to zero or more. Equal numbers stay equal.
-  const raised = nums.map((x) => x - lowest);
-  return next(raised);
+  return next(nums);
 }
 
 function hashMap(nums: number[]): boolean {
