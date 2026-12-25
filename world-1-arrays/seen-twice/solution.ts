@@ -1,15 +1,7 @@
-// CTRL+PUSH · Seen Twice · HashMap + Empty Check
+// CTRL+PUSH · Seen Twice · HashMap
 
 export function solve(nums: number[]): boolean {
-  return emptyCheck(nums, hashMap);
-}
-
-function emptyCheck(nums: number[], next: (nums: number[]) => boolean): boolean {
-  // An empty list has nothing to repeat.
-  if (nums.length === 0) {
-    return false;
-  }
-  return next(nums);
+  return hashMap(nums);
 }
 
 function hashMap(nums: number[]): boolean {

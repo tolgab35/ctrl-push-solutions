@@ -10,7 +10,7 @@ A step is one small piece of work my code does, so fewer steps means faster code
 
 | World | Problem | Level | Best | Cards | Solved |
 | --- | --- | --- | --- | --- | --- |
-| World 1 · Arrays | [Seen Twice](world-1-arrays/seen-twice) | Easy | 11 steps | Double Loop | 2026-12-24 |
+| World 1 · Arrays | [Seen Twice](world-1-arrays/seen-twice) | Easy | 8 steps | HashMap | 2026-12-24 |
 | World 1 · Arrays | [Pair Sum](world-1-arrays/pair-sum) | Easy | 12 steps | HashMap | 2026-12-24 |
 
 <!-- ctrl-push:progress:end -->
