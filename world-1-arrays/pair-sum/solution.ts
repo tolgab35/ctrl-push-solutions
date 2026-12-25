@@ -1,23 +1,18 @@
-// CTRL+PUSH · Pair Sum · HashMap
+// CTRL+PUSH · Pair Sum · Double Loop
 
 export function solve(nums: number[], target: number): [number, number] | null {
-  return hashMap(nums, target);
+  return doubleLoop(nums, target);
 }
 
-function hashMap(nums: number[], target: number): [number, number] | null {
-  // Remember every number in the list.
-  const seen = new Set<number>();
-  for (const x of nums) {
-    seen.add(x);
-  }
-
-  // For each number, look up the one that completes the pair.
+function doubleLoop(nums: number[], target: number): [number, number] | null {
+  // Try every pair until one adds up.
   for (let i = 0; i < nums.length; i++) {
-    const x = nums[i]!;
-    const other = target - x;
-    // A number cannot be paired with itself.
-    if (other !== x && seen.has(other)) {
-      return [x, other];
+    for (let j = i + 1; j < nums.length; j++) {
+      const a = nums[i]!;
+      const b = nums[j]!;
+      if (a + b === target) {
+        return [a, b];
+      }
     }
   }
   throw new Error('No pair adds up to the target');
